@@ -1,0 +1,9 @@
+date,buyer,country,product,spec,price,currency,unit,incoterm,quantity,source
+2025-06,DEMO Ministry of Health,Viet Nam,Cefixime,200 mg tablet x 10,1.35,USD,pack,CIP,120000,demo data
+2025-09,DEMO Provincial Hospital,Viet Nam,Cefixime,200 mg tablet x 10,1.52,USD,pack,DAP,40000,demo data
+2025-11,DEMO National Procurement,Indonesia,Cefixime,200 mg tablet x 10,1.18,USD,pack,CIP,300000,demo data
+2026-02,DEMO Ministry of Health,Philippines,Cefixime,200 mg capsule x 10,1.60,USD,pack,DAP,80000,demo data
+2026-04,DEMO Central Medical Stores,Kenya,Cefixime,200 mg tablet x 10,1.25,USD,pack,CIP,150000,demo data
+2026-05,DEMO Ministry of Health,Viet Nam,Cefixime,200 mg tablet x 10,1.41,USD,pack,CIP,90000,demo data
+2026-03,DEMO Health Fund,Egypt,Amoxicillin,500 mg capsule x 100,4.20,USD,pack,CIP,50000,demo data
+2026-07,DEMO Ministry of Health,Ghana,Amoxicillin,500 mg capsule x 100,3.85,USD,pack,CIP,70000,demo data

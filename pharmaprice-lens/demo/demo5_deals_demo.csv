@@ -1,0 +1,5 @@
+date,hs,flow,counterparty,country,price,currency,unit,incoterm,quantity,memo
+2025-09,2941,import,DEMO Supplier A,China,31.20,USD,kg,CIF,2000,demo data
+2025-12,2941,import,DEMO Supplier B,India,34.80,USD,kg,FOB,1000,demo data
+2026-03,2941,import,DEMO Supplier A,China,29.50,EUR,kg,CFR,1500,demo data
+2026-06,2941,export,DEMO Buyer V,Viet Nam,48.00,USD,kg,FOB,500,demo data
